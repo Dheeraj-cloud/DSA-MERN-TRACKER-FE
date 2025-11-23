@@ -1,0 +1,79 @@
+/* ========= GLOBAL MODERN UI THEME ========= */
+:root {
+  --primary: #0066ff;
+  --primary-dark: #004ecc;
+  --light-bg: #f8f9fd;
+  --card-bg: #ffffff;
+  --text-dark: #1d1d1d;
+  --shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+  --shadow-hover: 0 8px 26px rgba(0, 0, 0, 0.12);
+  --radius: 14px;
+}
+
+/* Page background */
+body {
+  background: var(--light-bg);
+  font-family: "Inter", sans-serif;
+  color: var(--text-dark);
+  transition: background 0.3s ease-in-out;
+}
+
+/* Smooth fade on page navigation */
+.page-transition {
+  animation: fadeSlideUp 0.4s ease forwards;
+}
+
+@keyframes fadeSlideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Premium Card Style */
+.card {
+  border-radius: var(--radius);
+  border: none;
+  background: var(--card-bg);
+  transition: transform 0.25s ease-in-out, box-shadow 0.25s ease-in-out;
+  box-shadow: var(--shadow);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Buttons */
+.btn-primary,
+.btn-dark,
+.btn-danger,
+.btn-secondary {
+  border-radius: 10px !important;
+  font-weight: 600;
+  padding: 6px 10px;
+  transition: all 0.25s ease;
+}
+
+.btn-primary:hover,
+.btn-dark:hover,
+.btn-danger:hover,
+.btn-secondary:hover {
+  transform: translateY(-2px);
+}
+
+/* Progress Glow */
+.progress {
+  background: #e5e8ef !important;
+  border-radius: 50px;
+}
+
+.progress-bar {
+  transition: width 0.6s ease-in-out;
+  border-radius: 50px;
+  box-shadow: 0 0 12px rgba(0, 102, 255, 0.6);
+}
